@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72">
+  <!-- Icono de Ontas: el mismo dibujo que ic_launcher_foreground.xml (zona visible del icono adaptable). -->
+  <rect x="18" y="18" width="72" height="72" fill="#77B62A"/>
+  <g transform="translate(54 54.5) scale(0.82) translate(-54 -54.5)">
+    <path fill="#FFFFFF" fill-rule="evenodd" d="M40,28 H68 A8,8 0 0 1 76,36 V66 A8,8 0 0 1 68,74 H40 A8,8 0 0 1 32,66 V36 A8,8 0 0 1 40,28 Z M40,38 H68 A2,2 0 0 1 70,40 V53 A2,2 0 0 1 68,55 H40 A2,2 0 0 1 38,53 V40 A2,2 0 0 1 40,38 Z M44,30.5 H64 V35.5 H44 Z M38,63 A3,3 0 1 0 44,63 A3,3 0 1 0 38,63 Z M64,63 A3,3 0 1 0 70,63 A3,3 0 1 0 64,63 Z"/>
+    <path fill="#C7D207" d="M44,30.5 H64 V35.5 H44 Z"/>
+    <path fill="#FFFFFF" d="M36,74 H45 V79 A2,2 0 0 1 43,81 H38 A2,2 0 0 1 36,79 Z M63,74 H72 V79 A2,2 0 0 1 70,81 H65 A2,2 0 0 1 63,79 Z"/>
+  </g>
+</svg>

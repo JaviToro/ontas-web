@@ -1,0 +1,79 @@
+/* Colores del tema de la app (ui/theme/Theme.kt). */
+:root {
+  color-scheme: light dark;
+  --bg: #f8faf0;
+  --surface: #edefe4;
+  --text: #1a1c16;
+  --muted: #44483d;
+  --primary: #3b6b1f;
+  --line: #c4c8ba;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #12140e;
+    --surface: #1e201a;
+    --text: #e2e3d9;
+    --muted: #c4c8ba;
+    --primary: #a0d57b;
+    --line: #44483d;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+main {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem 4rem;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+header img {
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+}
+
+header p { margin: 0; color: var(--muted); }
+
+h1 { font-size: 1.9rem; line-height: 1.2; margin: 0; }
+h2 { font-size: 1.2rem; margin: 2rem 0 0.4rem; }
+
+a { color: var(--primary); }
+
+.card {
+  background: var(--surface);
+  border-radius: 20px;
+  padding: 1.25rem 1.5rem;
+  margin: 1.5rem 0;
+}
+
+.muted { color: var(--muted); }
+
+ul { padding-left: 1.2rem; }
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: 3rem 0;
+}
+
+footer {
+  margin-top: 3rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
